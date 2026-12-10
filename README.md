@@ -1,18 +1,39 @@
-# AI User Skills Competition
+# 🏆 AI User Skills Competition
 
-AI adalah alat. Alat paling canggih pun percuma kalau pemakainya tidak bisa menggunakannya.
+> AI adalah alat. Alat paling canggih pun percuma kalau pemakainya tidak bisa menggunakannya.
 
-Kompetisi ini bukan adu otak AI, tapi adu keterampilan pemakainya.
+Kompetisi ini **bukan adu otak AI**, tapi **adu keterampilan pemakainya**.
 
-## Cara ikut
-1. Kirim karya nyata yang kamu buat dengan AI (sukarela, karya sendiri).
+## 🎯 Kategori
+1. **Karya Nyata** — produk, aplikasi, video, tulisan, bisnis
+2. **Bug Hunter** — temuan keamanan yang terbukti
+3. **Kreator** — konten yang dibuat dengan AI
+4. **Problem Solver** — masalah sulit yang diselesaikan dengan AI
+
+## 📝 Cara Ikut
+1. Kirim karya nyata buatanmu sendiri (sukarela).
 2. Ceritakan AI yang kamu pakai dan cara kamu mengarahkannya.
-3. Tunjukkan hasil akhirnya.
+3. Tunjukkan hasil akhir dan buktinya.
 
-## Penilaian
-- Keterampilan memakai AI
-- Hasil nyata
-- Kreativitas
-- Cara memeriksa dan mengambil keputusan
+## ⚖️ Penilaian (100 poin)
+| Kriteria | Poin |
+|---|---|
+| Keterampilan memakai AI | 30 |
+| Hasil nyata | 30 |
+| Kreativitas | 20 |
+| Memeriksa hasil & mengambil keputusan | 20 |
 
-Data pribadi orang lain tidak dikumpulkan. Hanya karya yang dikirim sendiri oleh peserta.
+## 🏅 Level
+- 🥉 Pemakai
+- 🥈 Operator
+- 🥇 Master
+- 👑 Legenda
+
+## 📜 Aturan
+- Karya sendiri, bukan karya orang lain.
+- Data pribadi orang lain tidak dikumpulkan.
+- Jujur soal bantuan AI yang dipakai.
+- Hasil harus bisa dibuktikan.
+
+## 👑 Pemenang
+Belum ada. Siapa yang pertama?
